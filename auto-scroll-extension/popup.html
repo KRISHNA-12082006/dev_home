@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Auto Scroll Reader</h2>
+    
+    <div class="control-group">
+      <button id="toggleBtn" class="btn btn-primary">Start Scrolling</button>
+    </div>
+
+    <div class="control-group">
+      <label for="speedSlider">Speed: <span id="speedValue">50</span> px/s</label>
+      <input type="range" id="speedSlider" min="1" max="200" value="30" step="1">
+    </div>
+
+    <div class="preset-buttons">
+      <button class="btn btn-small" data-speed="5">Very Slow</button>
+      <button class="btn btn-small" data-speed="15">Slow</button>
+      <button class="btn btn-small" data-speed="30">Medium</button>
+      <button class="btn btn-small" data-speed="60">Fast</button>
+    </div>
+
+    <div class="info">
+      <p>Keyboard shortcuts:</p>
+      <ul>
+        <li><strong>Space:</strong> Start/Stop</li>
+        <li><strong>↑/↓:</strong> Adjust speed</li>
+        <li><strong>R:</strong> Reset to top</li>
+      </ul>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
