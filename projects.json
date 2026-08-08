@@ -1,0 +1,20 @@
+[
+  {
+    "title": "StudyGenie – AI-Powered Study Companion",
+    "description": "A personalized AI tutor that helps learners review flashcards, understand concepts, and interact with study materials using LLM-powered assistance.",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500",
+    "tags": ["React", "Tailwind", "Flask", "OpenRouter", "MERN", "MongoDB", "Node.js", "Express.js", "JWT"],
+    "link": "https://studygenie-0j30.onrender.com/",
+    "github": "https://github.com/KRISHNA-12082006/DLBCSPJWD01_IU",
+    "tagline": "Try StudyGenie"
+  },
+  {
+    "title": "Quantum Musing – MERN Platform (Official Contribution)",
+    "description": "Contributed as a Full Stack Web Developer Intern & Project Coordinator to Quantum Musing’s core MERN-based platform. Worked extensively on the Admin Side (~70%) and supported Client Side Backend (~30%). Implemented scalable REST APIs, designed responsive interfaces using Tailwind, improved architecture flow, and coordinated cross-functional development with detailed documentation and milestone tracking.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500",
+    "tags": ["MERN", "React", "Node.js", "MongoDB", "Tailwind", "REST API"],
+    "link": "https://www.quantummusing.com",
+    "github": "",
+    "tagline": "View Contribution"
+  }
+]

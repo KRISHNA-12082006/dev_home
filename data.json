@@ -1,0 +1,114 @@
+{
+  "skills": [
+    {
+      "name": "Languages",
+      "icon": "code",
+      "items": [
+        { "name": "Python", "level": 90 },
+        { "name": "JavaScript", "level": 85 },
+        { "name": "C/C++", "level": 80 },
+        { "name": "SQL", "level": 75 }
+      ]
+    },
+    {
+      "name": "Frontend",
+      "icon": "laptop-code",
+      "items": [
+        { "name": "React.js", "level": 85 },
+        { "name": "Next.js", "level": 80 },
+        { "name": "HTML/CSS", "level": 90 },
+        { "name": "Tailwind CSS", "level": 85 }
+      ]
+    },
+    {
+      "name": "Backend",
+      "icon": "server",
+      "items": [
+        { "name": "Node.js", "level": 80 },
+        { "name": "Express.js", "level": 80 },
+        { "name": "Flask", "level": 85 },
+        { "name": "MongoDB", "level": 75 }
+      ]
+    },
+    {
+      "name": "Tools & Others",
+      "icon": "tools",
+      "items": [
+        { "name": "Git & GitHub", "level": 85 },
+        { "name": "DSA", "level": 80 },
+        { "name": "RESTful APIs", "level": 85 },
+        { "name": "Linux", "level": 75 }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "date": "Nov 2025 - Present",
+      "title": "Full Stack Developer Intern",
+      "subtitle": "Profiled",
+      "description": "Developing a software using the MERN stack and advanced libraries. Implementing OAuth-based authentication, integrating third party APIs, and enhancing backend security and scalability.",
+      "achievements": [
+        "Interacting with Designers",
+        "Implementing RESTful APIs and authentication systems",
+        "Optimizing application performance",
+        "Learning new technologies",
+        "Integrating features based on client requirements"
+      ]
+    },
+    {
+      "date": "Feb 2025 - April 2025",
+      "title": "Web Developer Intern",
+      "subtitle": "Quantummusing",
+      "description": " Developed and optimized full-stack modules using React.js, Node.js, Express.js, and MongoDB. Integrated secure login systems and collaborated via Git-based version control. Implemented a separate Admin Dashboard.",
+      "achievements": [
+        "Performed the role of Project Coordinnator and managed the team",
+        "Fixed bugs and implemented new features",
+        "Improved documentation and code quality",
+        "Led the team in completing the project on time",
+        "Designed and implemented a separate Admin Dashboard"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "date": "2024 - Present",
+      "title": "Bachelor of Computer Science",
+      "subtitle": "IU International University of Applied Sciences",
+      "description": "Pursuing Computer Science with a focus on AI/ML, Software, System Architecture, Data Structures and Algorithms.",
+      "achievements": [
+        "First Year Percentage: 90%",
+        "Active member of Coding Club",
+        "Active participant in Technical Events",
+        "Actively learning new technologies",
+        "Engagement in DSA Champs community"
+      ]
+    },
+    {
+      "date": "2023 - 2024",
+      "title": "Higher Secondary Education",
+      "subtitle": "Maharashtra State Board of Secondary and Higher Secondary Education",
+      "description": "Completed 12th grade with Computer Science and Mathematics.",
+      "achievements": [
+        "Scored 193/200 in Computer Science",
+        "Secured 95.94 percentile in JEE Mains",
+        "Led the Science Club"
+      ]
+    },
+    {
+      "date": "2022 - 2023",
+      "title": "Secondary Education",
+      "subtitle": "Maharashtra State Board of Secondary and Higher Secondary Education",
+      "description": "Completed 10th grade with extraordinary results.",
+      "achievements": [
+        "Scored 99/100 in Mathematics",
+        "Scored 98/100 in Science",
+        "Scored 96/100 in Social Studies",
+        "Participated in State Level MTSE"
+      ]
+    }
+  ],
+  "hackathons": [
+  ],
+  "achievements":[
+  ]
+}
